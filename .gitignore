@@ -1,0 +1,18 @@
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dokumen laporan, template, & lock files Microsoft Office
+~$*
+*.tmp
+*.docx
+*.pdf
+
+# Skrip generator internal & berkas Tahap 1 / kamus lama yang tidak diperlukan
+build_notebook.py
+build_report_docx.py
+UTS_S_nya_Saya_Akan_Lawan (1).ipynb
+Dataset/
+NLP/
+kamus_terbobot_inset_kilat.csv
