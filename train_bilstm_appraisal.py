@@ -250,7 +250,7 @@ def run_5fold_cv(
 
 
 def main():
-    ws = Path(r"d:\Kuliah\Semester 5\JST\MBG Bagus Ga Sih (2)\MBG Bagus Ga Sih")
+    ws = Path(__file__).resolve().parent
     df_old = pd.read_csv(ws / "dataset_mbg_siap_pakai.csv")
     df_new = pd.read_csv(ws / "dataset_mbg_appraisal_detail.csv")
 

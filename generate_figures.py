@@ -15,7 +15,7 @@ import pandas as pd
 
 plt.rcParams.update({
     "font.family": "serif",
-    "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "font.serif": ["Times New Roman", "Liberation Serif", "DejaVu Serif"],
     "font.size": 9,
     "axes.titlesize": 10,
     "axes.labelsize": 9,
@@ -301,7 +301,7 @@ def draw_sarcasm_comparison(results: dict, best_key: str, fig_dir: Path) -> None
 
 
 def main():
-    ws = Path(r"d:\Kuliah\Semester 5\JST\MBG Bagus Ga Sih (2)\MBG Bagus Ga Sih")
+    ws = Path(__file__).resolve().parent
     fig_dir = ws / "figures"
     fig_dir.mkdir(exist_ok=True)
 
